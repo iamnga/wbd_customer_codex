@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý khách hàng doanh nghiệp</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">Enterprise CRM</div>
+      <nav class="menu">
+        <button class="menu-item active" data-view="home">Trang chủ</button>
+        <button class="menu-item" data-view="customers">Quản lý khách hàng</button>
+        <button class="menu-item" data-view="reports">Báo cáo</button>
+      </nav>
+    </aside>
+    <main class="content">
+      <header class="page-header">
+        <div>
+          <h1 id="page-title">Trang chủ</h1>
+          <p id="page-description">Tổng quan hoạt động khách hàng doanh nghiệp.</p>
+        </div>
+        <div class="actions" id="page-actions"></div>
+      </header>
+      <section class="page" id="home-view"></section>
+      <section class="page hidden" id="customers-view"></section>
+      <section class="page hidden" id="customer-form-view"></section>
+      <section class="page hidden" id="reports-view"></section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="modal hidden" id="cancel-modal">
+    <div class="modal-content">
+      <h3>Dừng triển khai</h3>
+      <p>Vui lòng nhập lý do khách hàng dừng triển khai.</p>
+      <textarea id="cancel-reason" rows="4" placeholder="Nhập lý do..." ></textarea>
+      <div class="modal-actions">
+        <button class="btn-secondary" id="cancel-close">Hủy bỏ</button>
+        <button class="btn-primary" id="cancel-confirm">Xác nhận</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js" type="module"></script>
+</body>
+</html>
